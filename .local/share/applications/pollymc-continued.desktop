@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=PollyMC-Continued
+Comment=Discover, manage, and play Minecraft instances
+Type=Application
+Terminal=false
+Exec=env __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia _JAVA_AWT_WM_NONREPARENTING=1 /home/vikash/.local/bin/pollymc-continued
+StartupNotify=true
+Icon=pollymc-continued
+Categories=Game;ActionGame;AdventureGame;Simulation;PackageManager;
+Keywords=game;minecraft;mc;
+StartupWMClass=PollyMC
+MimeType=application/zip;application/x-modrinth-modpack+zip;x-scheme-handler/curseforge;x-scheme-handler/prismlauncher;x-scheme-handler/pollymc;

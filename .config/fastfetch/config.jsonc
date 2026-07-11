@@ -1,0 +1,45 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "kitty",
+    "source": "/usr/share/pixmaps/archlinux-logo.png",
+    "width": 20,
+    "padding": {
+      "right": 4
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "cyan"
+    },
+    "key": {
+      "width": 10
+    },
+    "pipe": false
+  },
+  "modules": [
+    {
+      "type": "title",
+      "key": "  ",
+      "fqdn": false
+    },
+    "break",
+    "os",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk",
+    "terminal",
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2
+    }
+  ]
+}

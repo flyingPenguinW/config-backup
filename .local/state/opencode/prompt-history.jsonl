@@ -1,0 +1,50 @@
+{"input":"still some errors","parts":[],"mode":"normal"}
+{"input":"line 37 text color isnt a thing and the excption rule for brave and stuff isnt working look look it up in docs","parts":[],"mode":"normal"}
+{"input":"yup the excptions not working the bar is still up on brave and stuff","parts":[],"mode":"normal"}
+{"input":"now working now for kitty one make it blend with colors used in kitty conf yk cause that thing syncs with my theme so ","parts":[],"mode":"normal"}
+{"input":"back to hyprland.lua \n\nmake so that davinchi always open in fullscreen mode and esc exists full screen mode ","parts":[],"mode":"normal"}
+{"input":"there are come error like internal and clients are req and unknow keysym ESC line 286","parts":[],"mode":"normal"}
+{"input":"make so that every floating window that happens always stay on top","parts":[],"mode":"normal"}
+{"input":"now super +t is not working for toggling on and off float windows","parts":[],"mode":"normal"}
+{"input":"remove super +v not a fan","parts":[],"mode":"normal"}
+{"input":"noice now back to noctalia.lua that config u put there put it in hyprland.lua u see i changed my theme and it went puff","parts":[],"mode":"normal"}
+{"input":"ohk that escape bind make it super + esc cause escape is yk -_- its neovim bind and i am dumb","parts":[],"mode":"normal"}
+{"input":"the title make it to 12 size and font jetbrains mono extra bold buttons size to 12 as well and move the title from center to left ","parts":[],"mode":"normal"}
+{"input":"add hydra launcher and steam to excptions as well ","parts":[],"mode":"normal"}
+{"input":"increade border width by 1 px","parts":[],"mode":"normal"}
+{"input":"no back to 2 ","parts":[],"mode":"normal"}
+{"input":"midnight.theme.css\n\nthis is well a theme for discord i want it to be off black dark with charcoal type color scheme ","parts":[],"mode":"normal"}
+{"input":"qt6ct says this application is not configured correctly","parts":[],"mode":"normal"}
+{"input":"use hyprland lua for that ","parts":[],"mode":"normal"}
+{"input":"there is a midnight theme here edit it to be a shade of charcoal grey monochrome and rounded corners to 4 ","parts":[],"mode":"normal"}
+{"input":"remove close buttons on gtk apps on flatpak and normal native apps ","parts":[],"mode":"normal"}
+{"input":"nope not working","parts":[],"mode":"normal"}
+{"input":"wait close button is gone but min and max are back remove them too","parts":[],"mode":"normal"}
+{"input":"hamburg menu as well","parts":[],"mode":"normal"}
+{"input":"now make tlauncher always launch through native wayland","parts":[],"mode":"normal"}
+{"input":"tlauncher is not wayland native yk any launcher that allows me to play monecraft for free locally on linux ","parts":[],"mode":"normal"}
+{"input":"downloadded app image in Downloads folder so can you installit","parts":[],"mode":"normal"}
+{"input":"not launching from launcher fix that and its not themed that as well","parts":[],"mode":"normal"}
+{"input":"works but 1 its not using my gpu at its peak the max it does it 30% but cpu bottlenecks at 90% how to fix that","parts":[],"mode":"normal"}
+{"input":"ok i am playing on vulkan its new (google it does that too need sodium)","parts":[],"mode":"normal"}
+{"input":"wait no its useing my intel cpu instead of my nvidia one ","parts":[],"mode":"normal"}
+{"input":"now much better now how to install mods in this pollymmc continues","parts":[],"mode":"normal"}
+{"input":"ok can you look up and tell me which shader and modloader will work on vulkan (the new updated one)","parts":[],"mode":"normal"}
+{"input":"no iris says switch to opengl for shaders cause iris dosnt support shader as on vulkan fr now","parts":[],"mode":"normal"}
+{"input":"[Pasted ~27 lines] ","parts":[{"type":"text","text":"PollyMC-Continued version: 9.0.0-main (unknown)\n\nLaunched instance in online mode\n\nlogin.microsoftonline.com resolves to:\n  2603:1046:2000:60::e, 2603:1046:2000:60::c, 2603:1046:2000:60::f, 2603:1046:2000:60::11, 2603:1046:2000:60::12, 2603:1046:2000:60::9, 2603:1046:2000:60::13, 2603:1046:2000:60::d, 20.190.145.141, 20.190.145.140, 20.190.145.160, 20.190.145.142, 40.126.17.134, 20.190.145.143, 40.126.17.135, 40.126.17.132\n\nsession.minecraft.net resolves to:\n  2620:1ec:46::48, 2620:1ec:bdf::48, 150.171.109.129\n\ntextures.minecraft.net resolves to:\n  2620:1ec:bdf::48, 2620:1ec:46::48, 150.171.109.129\n\napi.mojang.com resolves to:\n  2620:1ec:bdf::68, 2620:1ec:46::68, 13.107.246.68, 13.107.213.68\n\nMinecraft folder is:\n  /home/vikash/.local/share/PollyMC/instances/Protocol Zero - A Modern Zombie Apocalypse/minecraft\n\nNo compatible Java version was found. Using the default one.\nJava path is:\n  /home/vikash/.local/share/PollyMC/java/java-runtime-epsilon/bin/java\nJava is version 25.0.1, using 64 (amd64) architecture, from Microsoft\nThis instance is not compatible with Java version 25.\nPlease switch to one of the following Java versions for this instance:\nJava version 17\nGo to instance Java settings to change your Java version or disable the Java compatibility check if you know what you're doing.","source":{"text":{"start":0,"end":18,"value":"[Pasted ~27 lines]"}}}],"mode":"normal"}
+{"input":"i have my hyprland lua and in there i have bars remove bar and make it so that it only appears on kitty and vesktop and zed ","parts":[],"mode":"normal"}
+{"input":"ok make border 2 again and make f11 to fullscreen an application","parts":[],"mode":"normal"}
+{"input":"gpu memory full issue davinchi fix ","parts":[],"mode":"normal"}
+{"input":"error 449","parts":[],"mode":"normal"}
+{"input":"humm edit davinchi launcher to launch through nvidia gpu","parts":[],"mode":"normal"}
+{"input":".desktop file","parts":[],"mode":"normal"}
+{"input":"change kitty font to jetbrains mono","parts":[],"mode":"normal"}
+{"input":"make so everything uses jetbrains mono font nerd or mono varitent use whatever is better overall","parts":[],"mode":"normal"}
+{"input":"not just this one ui like gtk qt and other apps as well","parts":[],"mode":"normal"}
+{"input":"smoething that is jet brains mono but can replace sans","parts":[],"mode":"normal"}
+{"input":"fira sans make every sans font to fira sans i think install it as well use polkit for pass","parts":[],"mode":"normal"}
+{"input":"as for kitty keep it jetbrains mono only","parts":[],"mode":"normal"}
+{"input":"i downloaded fira sans in Downloads folder install it","parts":[],"mode":"normal"}
+{"input":"ok backup all my apps config file in such a way my logins dont reach them or my ip but make sure all the config someone use them as backup each config woulld load like settings and stuff but not yk dangerous stuff ","parts":[],"mode":"normal"}
+{"input":"remove tlauncher remove hydralauncher puse audio spicetify from there do backup fonts and themes and stuff","parts":[],"mode":"normal"}
+{"input":"whats remaining anything with my logins as well like browser and spotify ","parts":[],"mode":"normal"}

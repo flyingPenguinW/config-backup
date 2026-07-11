@@ -1,0 +1,24 @@
+{
+  "Applications": [
+    "/usr/share/applications/com.rtosta.zapzap.nogpu.desktop",
+    "/usr/share/applications/nvidia-settings.desktop",
+    "/usr/share/applications/hydralauncher.desktop",
+    "/usr/share/applications/io.missioncenter.MissionCenter.desktop",
+    "/usr/share/applications/zen.desktop",
+    "/home/vikash/.local/share/applications/brave-origin.desktop",
+    "/usr/share/applications/obsidian.desktop",
+    "/home/vikash/.local/share/applications/com.blackmagicdesign.resolve.desktop",
+    "/usr/share/applications/org.gnome.FileRoller.desktop",
+    "/usr/share/applications/com.blackmagicdesign.resolve.desktop",
+    "/var/lib/flatpak/exports/share/applications/io.github.kolunmi.Bazaar.desktop",
+    "/home/vikash/.local/share/applications/spotify.desktop",
+    "/usr/share/applications/com.rtosta.zapzap.desktop",
+    "/usr/share/applications/com.obsproject.Studio.desktop",
+    "/usr/share/applications/lstopo.desktop",
+    "/home/vikash/.local/share/applications/pollymc-continued.desktop",
+    "/usr/share/applications/avahi-discover.desktop",
+    "/usr/share/applications/com.yyl.hpmanager.desktop",
+    "/usr/share/applications/qt5ct.desktop",
+    "/usr/share/applications/qt6ct.desktop"
+  ]
+}

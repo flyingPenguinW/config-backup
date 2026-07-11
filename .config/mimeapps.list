@@ -1,0 +1,9 @@
+
+[Default Applications]
+x-scheme-handler/betterdiscord=discord.desktop
+x-scheme-handler/hydralauncher=hydralauncher.desktop
+x-scheme-handler/magnet=motrix-next-handler.desktop
+x-scheme-handler/ed2k=motrix-next-handler.desktop
+x-scheme-handler/motrixnext=motrix-next-handler.desktop
+x-scheme-handler/thunder=motrix-next-handler.desktop
+x-scheme-handler/discord=vesktop.desktop

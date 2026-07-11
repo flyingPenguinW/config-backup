@@ -1,0 +1,7 @@
+{
+    "discordBranch": "stable",
+    "minimizeToTray": true,
+    "arRPC": true,
+    "splashColor": "rgb(148, 148, 148)",
+    "splashBackground": "rgb(26, 26, 26)"
+}

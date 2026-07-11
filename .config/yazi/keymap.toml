@@ -1,0 +1,11 @@
+[manager]
+prepend_keymap = [
+  { on = "<C-h>", run = "toggle_hidden", desc = "Toggle hidden files" },
+  { on = "<C-n>", run = "parent",        desc = "Go to parent directory" },
+  { on = "<C-p>", run = [ "show" ],      desc = "Show current path" },
+  { on = "<C-q>", run = "quit",          desc = "Quit" },
+  { on = "y",     run = "yank",          desc = "Yank selected files" },
+  { on = "p",     run = "paste",         desc = "Paste yanked files" },
+  { on = "dd",    run = "trash",         desc = "Trash selected files" },
+  { on = "~",     run = "toggle_hidden", desc = "Toggle hidden files" },
+]

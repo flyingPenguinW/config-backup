@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=TLauncher
+Comment=Run client for the games
+Exec=env GDK_BACKEND=wayland _JAVA_AWT_WM_NONREPARENTING=1 /usr/games/tlauncher/lib/jvm/jre/bin/java -Djava.awt.tryWayland=true -Dfile.encoding=UTF8 -jar /usr/games/tlauncher/starter-core.jar
+Icon=tlauncher.png
+Terminal=false
+Path=/usr/games/tlauncher
+Type=Application

@@ -1,0 +1,23 @@
+format = "$username$directory$git_branch$git_status$fill$time$line_break❯ "
+
+[directory]
+truncation_length = 3
+style = "bold fg:#c7cd64"
+
+[git_branch]
+style = "fg:#c8ca98"
+format = "[$symbol$branch]($style)"
+
+[git_status]
+style = "fg:#e5e3d7"
+
+[time]
+disabled = false
+format = "[$time]($style)"
+style = "fg:#c4c3b3"
+time_format = "%H:%M"
+
+[username]
+show_always = false
+style_user = "fg:#c7cd64"
+format = "[$user]($style)"

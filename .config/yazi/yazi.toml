@@ -1,0 +1,19 @@
+[manager]
+ratio            = [1, 4, 3]
+show_hidden      = true
+show_symlink     = true
+scrolloff        = 8
+sort_dir_first   = true
+
+[preview]
+tab_size    = 4
+max_width   = 600
+max_height  = 900
+cache_dir   = "/tmp/yazi-cache"
+
+[pick]
+max_height = 20
+
+[ya]
+show_hidden = true
+show_symlink = true

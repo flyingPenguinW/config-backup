@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MotrixNext
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/thunder;x-scheme-handler/motrixnext;x-scheme-handler/ed2k;x-scheme-handler/magnet
+Exec="/usr/bin/motrix-next" %u
